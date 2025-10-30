@@ -4,7 +4,7 @@ export async function POST(req: Request) {
   try {
     const { markdown } = await req.json();
 
-    const output = `# Gemini AI Response\n\n Here's the analyzed version:\n\n${markdown}\n\n---\n✨ AI-generated summary here.`;
+    const output = `# Gemini Response\n\n Here's the analyzed version:\n\n${markdown}\n\n---`;
 
     return NextResponse.json({ output, status: "success" });
   } catch (error) {
